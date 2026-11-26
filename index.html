@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Памяти жертв Беслана</title>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #e0e0e0;
+            font-family: 'Times New Roman', Times, serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 36px;
+            font-weight: normal;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+        .date {
+            font-size: 24px;
+            color: #a0a0a0;
+            margin-bottom: 40px;
+            letter-spacing: 4px;
+        }
+        .candle {
+            font-size: 60px;
+            margin: 30px 0;
+            animation: flicker 2s infinite alternate;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            color: #cccccc;
+        }
+        .line {
+            width: 100px;
+            height: 1px;
+            background-color: #555;
+            margin: 40px auto;
+        }
+
+        /* Блок для фотографий */
+        .photo-gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .photo-item {
+            background: #151515;
+            padding: 10px;
+            border: 1px solid #333;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+        .photo-item img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            filter: grayscale(100%); /* Делаем фото черно-белыми */
+        }
+        .photo-caption {
+            font-size: 14px;
+            color: #777;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        .footer {
+            font-size: 14px;
+            color: #555;
+            margin-top: 60px;
+            border-top: 1px solid #222;
+            padding-top: 20px;
+        }
+        .footer a {
+            color: #777;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .footer a:hover {
+            color: #a855f7;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 0.8; transform: scale(0.98); text-shadow: 0 0 10px #ff9900; }
+            100% { opacity: 1; transform: scale(1.02); text-shadow: 0 0 20px #ff9900, 0 0 30px #ff9900; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="candle">🕯️</div>
+
+        <h1>ПАМЯТИ ЖЕРТВ ТРАГЕДИИ В БЕСЛАНЕ</h1>
+        <div class="date">03.09.2004</div>
+
+        <p>
+            В этот день, 3 сентября 2004 года, в результате террористического акта в школе №1 города Беслан погибли 334 человека, из них 186 детей.
+        </p>
+
+        <p>
+            Мы помним. Мы скорбим.<br>
+            Вечная память невинным жертвам.
+        </p>
+        
+        <div class="footer">
+            Сайт создан в память о погибших.<br><br>
+            При поддержке <a href="https://nexacorepc.ru" target="_blank">NexacorePC</a>
+        </div>
+    </div>
+
+</body>
+</html>
